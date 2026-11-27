@@ -1,10 +1,10 @@
-Planejamento e Implementação de Sub-redes IPv4
+# Planejamento e Implementação de Sub-redes IPv4
 
-Sobre o projeto
+## Sobre o projeto
 
 Projeto prático desenvolvido no Cisco Packet Tracer 9.0, com o objetivo de dividir uma rede IPv4 "/24" em cinco sub-redes "/27", configurar o endereçamento IP dos dispositivos e validar a comunicação entre diferentes redes por meio de testes de conectividade.
 
-Objetivos
+## Objetivos
 
 - Aplicar conceitos de subnetting IPv4.
 - Calcular endereços de rede, hosts e broadcast.
@@ -12,7 +12,7 @@ Objetivos
 - Configurar interfaces de um roteador.
 - Validar a comunicação entre diferentes sub-redes.
 
-Tecnologias e conceitos utilizados
+## Tecnologias e conceitos utilizados
 
 - Cisco Packet Tracer 9.0
 - IPv4
@@ -21,7 +21,7 @@ Tecnologias e conceitos utilizados
 - Roteamento entre redes
 - ICMP (Ping)
 
-Topologia da rede
+## Topologia da rede
 
 ![Topologia da rede](Subrede_10.20.30.0.png)
 
@@ -32,7 +32,7 @@ A topologia foi composta por:
 - 10 computadores
 - 5 sub-redes IPv4
 
-Planejamento de endereçamento
+## Planejamento de endereçamento
 
 Rede original: "10.20.30.0/24"
 
@@ -45,7 +45,7 @@ Sub-rede| Endereço de rede| Gateway| Broadcast
 4| 10.20.30.160/27| 10.20.30.161| 10.20.30.191
 5| 10.20.30.192/27| 10.20.30.193| 10.20.30.223
 
-Configuração do roteador
+## Configuração do roteador
 
 Foram configuradas cinco interfaces GigabitEthernet no roteador, cada uma associada ao gateway de uma das sub-redes.
 
@@ -57,7 +57,7 @@ O roteamento entre as redes foi realizado por meio das redes diretamente conecta
 
 ![Tabela de roteamento](Show%20ip%20route.png)
 
-Testes de conectividade
+## Testes de conectividade
 
 Foram realizados cinco testes de ping entre computadores pertencentes a sub-redes diferentes. Cada teste foi executado duas vezes.
 
@@ -81,11 +81,11 @@ Foram realizados cinco testes de ping entre computadores pertencentes a sub-rede
 
 Resultado: os cinco testes confirmaram a comunicação entre as sub-redes. Nas quatro primeiras execuções houve perda de um pacote; nas respectivas segundas execuções, todos os pacotes foram recebidos com sucesso. O quinto teste apresentou 0% de perda nas duas execuções.
 
-Arquivo do projeto
+## Arquivo do projeto
 
 "Subrede_10.20.30.0.pkt"
 
-Competências desenvolvidas
+## Competências desenvolvidas
 
 - Planejamento de redes IPv4.
 - Cálculo e divisão de sub-redes (Subnetting).
